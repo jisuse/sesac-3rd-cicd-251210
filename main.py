@@ -50,6 +50,8 @@ def create_todo(data:CreateTodoSchema):
 
 @app.get("/read/{id}",status_code=200)
 def read_todo(id:str):
+    print("hello world")
+    cursor = conn.cursor()
     cursor.execute(
         """
             SELECT * FROM todos 
